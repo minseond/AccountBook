@@ -82,8 +82,8 @@ SSAFY 관통 프로젝트로 진행한 **AI 기반 가계부 & 소비 분석 웹
 
 --- 
 ## 🚀 실행 방법
-cd frontend
-npm install
-npm run dev
+- cd frontend
+- npm install
+- npm run dev
 
 
